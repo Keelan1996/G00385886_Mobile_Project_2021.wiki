@@ -17,7 +17,7 @@ Info about Batman
 
 Once you click into the Harry potter name you are given all movies harry potter has been in through htttpclient and an option to see the characters background.
 
-https://github.com/Keelan1996/G00385886_Mobile_Project_2021/blob/main/src/images/project%20pics/harryInfo.PNG
+![](https://github.com/Keelan1996/G00385886_Mobile_Project_2021/blob/main/src/images/project%20pics/harryInfo.PNG)
 Harry Potter background Info
 
 
