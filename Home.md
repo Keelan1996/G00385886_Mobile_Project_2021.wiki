@@ -4,7 +4,7 @@ Welcome to the G00385886_Mobile_Project_2021 wiki!
 
 ![](https://github.com/Keelan1996/G00385886_Mobile_Project_2021/blob/main/src/images/project%20pics/Capture.PNG)
 
-This is the main page of the of the app where there is a couple of paths into different super-hero sections in where you can learn more about the character and their movies.
+This is the main page of the of the app where there is a couple of paths into different super-hero sections in where you can learn more about the character and their movies, all the pages have navigation back buttons to enter the main page again.
 
 ![](https://github.com/Keelan1996/G00385886_Mobile_Project_2021/blob/main/src/images/project%20pics/fav.PNG)
 If you click into the favourite super-hero button on the main page it will take you to this page in where you can select your favourite super-hero and store that in storage. Your favourite super-hero will then display on the main page (you may need to refresh the page for it to pop up), this was done using Storage.
